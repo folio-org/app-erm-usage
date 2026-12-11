@@ -8,12 +8,10 @@ Application descriptor repository for app-erm-usage.
 |:--------------------------|
 | `mod-erm-usage`           |
 | `mod-erm-usage-harvester` |
-| `mod-eusage-reports`      |
 
 ## UI Modules
 
 | Module name                                 |
 |:--------------------------------------------|
-| `folio_plugin-eusage-reports`               |
 | `folio_erm-usage`                           |
 | `folio_plugin-find-erm-usage-data-provider` |
