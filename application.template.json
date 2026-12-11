@@ -5,13 +5,8 @@
   "platform": "complete",
   "dependencies": [
     {
-      "name": "app-acquisitions",
+      "name": "app-platform-minimal",
       "version": "^2.1.0-SNAPSHOT",
-      "preRelease": "only"
-    },
-    {
-      "name": "app-agreements",
-      "version": "^1.0.0-SNAPSHOT",
       "preRelease": "only"
     }
   ],
@@ -25,19 +20,9 @@
       "name": "mod-erm-usage-harvester",
         "version": "latest",
         "preRelease": "only"
-    },
-    {
-      "name": "mod-eusage-reports",
-        "version": "latest",
-        "preRelease": "only"
     }
   ],
   "uiModules": [
-    {
-      "name": "folio_plugin-eusage-reports",
-        "version": "latest",
-        "preRelease": "only"
-    },
     {
       "name": "folio_erm-usage",
         "version": "latest",
