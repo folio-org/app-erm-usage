@@ -1,20 +1,20 @@
 {
-  "id" : "app-erm-usage-3.1.0-SNAPSHOT.100200000012444",
+  "id" : "app-erm-usage-3.1.0-SNAPSHOT.100200000012446",
   "name" : "app-erm-usage",
-  "version" : "3.1.0-SNAPSHOT.100200000012444",
+  "version" : "3.1.0-SNAPSHOT.100200000012446",
   "description" : "Application for ERM Usage platform installation for Quesnelia",
   "modules" : [ {
-    "id" : "mod-eusage-reports-3.1.2-SNAPSHOT.2056",
-    "name" : "mod-eusage-reports",
-    "version" : "3.1.2-SNAPSHOT.2056"
+    "id" : "mod-erm-usage-harvester-6.0.0-SNAPSHOT.2398",
+    "name" : "mod-erm-usage-harvester",
+    "version" : "6.0.0-SNAPSHOT.2398"
   }, {
     "id" : "mod-erm-usage-6.0.0-SNAPSHOT.2322",
     "name" : "mod-erm-usage",
     "version" : "6.0.0-SNAPSHOT.2322"
   }, {
-    "id" : "mod-erm-usage-harvester-6.0.0-SNAPSHOT.2365",
-    "name" : "mod-erm-usage-harvester",
-    "version" : "6.0.0-SNAPSHOT.2365"
+    "id" : "mod-eusage-reports-3.1.2-SNAPSHOT.2056",
+    "name" : "mod-eusage-reports",
+    "version" : "3.1.2-SNAPSHOT.2056"
   } ],
   "uiModules" : [ {
     "id" : "folio_plugin-eusage-reports-4.1.1099000000000249",
@@ -342,7 +342,7 @@
       }
     }
   }, {
-    "id" : "mod-erm-usage-harvester-6.0.0-SNAPSHOT.2365",
+    "id" : "mod-erm-usage-harvester-6.0.0-SNAPSHOT.2398",
     "name" : "erm-usage-harvester",
     "requires" : [ {
       "id" : "usage-data-providers",
@@ -503,7 +503,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-erm-usage-harvester:6.0.0-SNAPSHOT.2365",
+      "dockerImage" : "folioci/mod-erm-usage-harvester:6.0.0-SNAPSHOT.2398",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
