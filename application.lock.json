@@ -1,12 +1,12 @@
 {
-  "id" : "app-erm-usage-3.1.0-SNAPSHOT.100200000012454",
+  "id" : "app-erm-usage-3.1.0-SNAPSHOT.100200000012456",
   "name" : "app-erm-usage",
-  "version" : "3.1.0-SNAPSHOT.100200000012454",
+  "version" : "3.1.0-SNAPSHOT.100200000012456",
   "description" : "Application for ERM Usage platform installation for Quesnelia",
   "modules" : [ {
-    "id" : "mod-eusage-reports-3.1.2-SNAPSHOT.2062",
+    "id" : "mod-eusage-reports-3.1.2-SNAPSHOT.2071",
     "name" : "mod-eusage-reports",
-    "version" : "3.1.2-SNAPSHOT.2062"
+    "version" : "3.1.2-SNAPSHOT.2071"
   }, {
     "id" : "mod-erm-usage-6.0.0-SNAPSHOT.2322",
     "name" : "mod-erm-usage",
@@ -549,7 +549,7 @@
       }
     }
   }, {
-    "id" : "mod-eusage-reports-3.1.2-SNAPSHOT.2062",
+    "id" : "mod-eusage-reports-3.1.2-SNAPSHOT.2071",
     "name" : "eusage reports",
     "requires" : [ {
       "id" : "erm",
@@ -702,7 +702,7 @@
       "subPermissions" : [ "eusage-reports.get-all", "eusage-reports-report-titles.collection.post", "eusage-reports-report-titles-from-counter.post", "eusage-reports-report-data-from-agreement.post" ]
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-eusage-reports:3.1.2-SNAPSHOT.2062",
+      "dockerImage" : "folioci/mod-eusage-reports:3.1.2-SNAPSHOT.2071",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
